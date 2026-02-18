@@ -1,0 +1,62 @@
+# =========================================
+# swap.cc Discord Bot – Git Ignore File
+# =========================================
+
+# Node.js core
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+.envrc
+*.key
+*.pem
+
+# Data
+data/
+
+# Logs
+logs/
+*.log
+debug.log
+*.pid
+*.seed
+*.pid.lock
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# Build and cache files
+dist/
+build/
+.cache/
+coverage/
+tmp/
+*.tmp
+*.out
+
+# Docker (if used)
+docker-compose.override.yml
+docker-compose.prod.yml
+*.env.docker
+
+# Backups
+*.old
+*.backup
+*.orig
+*.rej
+old-utils/
+swapbot.zip

@@ -1,0 +1,16 @@
+# Normalize line endings for all text files
+* text=auto eol=lf
+
+# Treat JS/JSON/MD as UTF-8 text for proper diffs
+*.js text diff=javascript
+*.json text diff=json
+*.md text diff=markdown
+*.env text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
